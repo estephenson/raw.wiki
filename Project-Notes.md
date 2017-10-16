@@ -1,1 +1,7 @@
-Welcome to the raw wiki!
+# Downloading Data
+There are several existing methods to download data living in the bottom of the directives.js file. I managed to add a new download fairly easily, and I could also manipulate the download to be a different executable file type - adding a .py or a .js extension was enough to create executable files. The challenge now will be to get these files to contain meaningful content.
+
+# Finding the Chart
+It's not too difficult to print the generated chart as an SVG, since that's what lives in the HTML. Printing out the whole chart or just one group is fairly easy, since you can just grab the HTML of the chart element. More difficult will be reconstructing the d3 code that is used to create the chart in the first place. Functions are printable using the toString() method, and it's possible to print the parent function in some places using scope.chart.functionName. 
+
+We can now get the name of the chart as the user clicks on it - next step is to see if we can plug data (the model) into this chart. We also need to see if we can get the correct data to still print out at the download location.
