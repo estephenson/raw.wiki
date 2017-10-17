@@ -11,4 +11,4 @@ It's possible to download the correct draw function from D3, so that you're gett
 However, we're still running into the issue of customization. If the user has altered the chart significantly (with colors, labels, etc) I'm not sure how we're going to get that data.
 It should be possible to download the data model as well and just feed the data model into the draw function of the selected chart. I can download all of the data, but it remains to be seen if the draw code will work when disconnected from the rest of the raw environment.
 
-Loading the raw d3 code into my browser, an error is thrown because it doesn't know what "points" is.
+Loading the raw d3 code into my browser, an error is thrown because it doesn't know what "points" is. To fix this, we'll have to pass in both the raw model (models?) and the data.
