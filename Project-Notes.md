@@ -12,3 +12,12 @@ However, we're still running into the issue of customization. If the user has al
 It should be possible to download the data model as well and just feed the data model into the draw function of the selected chart. I can download all of the data, but it remains to be seen if the draw code will work when disconnected from the rest of the raw environment.
 
 Loading the raw d3 code into my browser, an error is thrown because it doesn't know what "points" is. To fix this, we'll have to pass in both the raw model (models?) and the data.
+
+
+Next steps:
+Create a library to hold the raw.js file. Then we can reference this file in creating our html page - that way we won't need to call all the individual functions. 
+
+Structure of the file we're downloading will be:
+JSON of the data
+JSON of the mapping from model -> data
+Draw function for specific chart
