@@ -21,3 +21,6 @@ Structure of the file we're downloading will be:
 JSON of the data
 JSON of the mapping from model -> data
 Draw function for specific chart
+
+Notes for week of 10/19:
+It's not enough to get the draw function for the chart - also have to get at the anonymous function before that
