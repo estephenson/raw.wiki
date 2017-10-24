@@ -28,5 +28,4 @@ To get raw to act like a library, we need to host it somewhere
 This doesn't work from github - it thinks we're working with text/html files and refuses to execute
 Hosting as a github gist causes the code itself to show up on the webpage (see 6.html for an example)
 
-New - the page loads without errors when getting raw.js locally (not even complaining about the lack of points like it did before)
-But, it's not loading anything at all - is this just me forgetting how HTML works??
+New - can get raw library to load when I reference it locally. Need to have a server running in order to get the JS up and running.
