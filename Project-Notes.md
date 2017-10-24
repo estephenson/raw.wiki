@@ -30,3 +30,4 @@ Notes for week of 10/19:
 
 New - can get raw library to load when I reference it locally. Need to have a server running in order to get the JS up and running.
 * this still doesn't know what points is :( 
+* now it also doesn't seem to know where raw went??
