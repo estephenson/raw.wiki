@@ -24,3 +24,5 @@ Draw function for specific chart
 
 Notes for week of 10/19:
 It's not enough to get the draw function for the chart - also have to get at the anonymous function before that
+To get raw to act like a library, we need to host it somewhere
+This doesn't work from github - it thinks we're working with text/html files and refuses to execute
