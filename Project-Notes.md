@@ -29,3 +29,4 @@ Notes for week of 10/19:
 * Hosting as a github gist causes the code itself to show up on the webpage (see 6.html for an example)
 
 New - can get raw library to load when I reference it locally. Need to have a server running in order to get the JS up and running.
+* this still doesn't know what points is :( 
