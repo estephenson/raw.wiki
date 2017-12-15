@@ -3,6 +3,9 @@ This repository is a forked version of the raw data visualization repository (fo
 NOTE: this repository is experimental and currently only functions for the following charts in raw:
 * Circular Dendogram
 * Cluster Dendogram
+* Delaunay Triangulation
+* Scatter Plot
+* Voronoi Tesselation
 
 ### To get a d3 version of your raw graph:
 
@@ -10,9 +13,9 @@ Download a copy of my repository. Launch raw.js by running a local server within
 
 Create your desired graph by navigating to localhost:port. This will bring up a version of raw that you can use to create your graph. After you've created your graph, go to the "Download" section and select "HTML".
 
+After you've downloaded your new HTML file, you'll need to run another server to view its results.
 
-
-If you don't have an internet connection, the downloaded code will not run. To run the code without an internet connection, you will need to point the downloaded HTML headers to local versions of raw.js (found under lib/raw.js in this repository) and a local version of d3.js (download d3 here: https://d3js.org/)
+If you don't have an internet connection, the downloaded code will not run. To run the code without an internet connection, you will need to point the current HTML headers to local versions of raw.js (found under lib/raw.js in this repository) and a local version of d3.js (download d3 here: https://d3js.org/)
 
 
 
