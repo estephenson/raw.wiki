@@ -29,5 +29,9 @@ Notes for week of 10/19:
 * Hosting as a github gist causes the code itself to show up on the webpage (see 6.html for an example)
 
 New - can get raw library to load when I reference it locally. Need to have a server running in order to get the JS up and running.
-* this still doesn't know what points is :( 
-* now it also doesn't seem to know where raw went??
+
+# End of Semester Notes:
+Some of the charts work, but not the ones that call model.map
+* it's likely that this is because they require both the model and the original data (right now we're only feeding them the model)
+
+Custom colors/widths/charts also don't work right now - could probably be solved by figuring out where all those custom values are stored and manually find/replacing them in D3.
