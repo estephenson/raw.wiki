@@ -7,6 +7,8 @@ NOTE: this repository is experimental and currently only functions for the follo
 * Scatter Plot
 * Voronoi Tesselation
 
+Custom colors, sizes, etc will not be respected when you download your graph.
+
 ### To get a d3 version of your raw graph:
 
 Download a copy of my repository. Launch raw.js by running a local server within the main directory. (python -m SimpleHTTPServer port works nicely for this.)
